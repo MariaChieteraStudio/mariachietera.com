@@ -17,12 +17,18 @@ Website for Maria Chietera (Training, Coaching, Mindfulness) built with [Hugo](h
 | Home page (Hero, partner logos, pillars) | [`layouts/home.html`](layouts/home.html) |
 | Services page | [`layouts/services.html`](layouts/services.html) |
 | About page (bio, experience, credentials, badges) | [`layouts/about.html`](layouts/about.html) |
-| Contact page & email form | [`content/contact.md`](content/contact.md) and [`layouts/_shortcodes/contact-form.html`](layouts/_shortcodes/contact-form.html) |
+| Contact page & email form | [`content/contact.md`](content/contact.md), [`layouts/contact.html`](layouts/contact.html), and [`layouts/_shortcodes/contact-form.html`](layouts/_shortcodes/contact-form.html) |
 | Brand Guidelines page | [`layouts/brand.html`](layouts/brand.html) |
 | Site navigation & title | [`config/_default/hugo.toml`](config/_default/hugo.toml) |
 | Photos, logos & badges | [`static/images/`](static/images/) |
 | Downloadable brand kit assets | [`static/brand/`](static/brand/) |
+| Self-hosted fonts | [`static/fonts/`](static/fonts/) |
+| Social media kit (repo-only, not published to site) | [`socials/`](socials/) |
 | Styles & colours | [`assets/css/style.css`](assets/css/style.css) |
+
+## Social Media Kit
+
+Platform-sized covers, headers, and avatars for all socials live in [`socials/`](socials/README.md) (kept in the repository, not published to the live website).
 
 ### Adding a New Blog Post
 
@@ -69,4 +75,4 @@ Copyright &copy; Maria Chietera. All rights reserved.
 
 All original writing, photography, custom Hugo theme, layout, UI/UX design, code, and brand assets in this repository are the property of Maria Chietera and may not be reproduced or redistributed without permission. Partners and media may use the official brand kit assets listed at [mariachietera.com/brand](https://mariachietera.com/brand/) solely to feature or credit Maria Chietera.
 
-All third-party company logos and certification marks remain the trademarks of their respective owners and are used solely to identify collaborations and active credentials. Typefaces (`Cormorant Garamond`, `Inter`) are served via Google Fonts under the SIL Open Font License (OFL).
+All third-party company logos and certification marks remain the trademarks of their respective owners and are used solely to identify collaborations and active credentials. Self-hosted typefaces (`Cormorant Garamond`, `Inter`) are licensed under the SIL Open Font License (OFL).
