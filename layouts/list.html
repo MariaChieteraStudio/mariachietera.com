@@ -7,9 +7,16 @@
             <p class="page-subtitle">Notes on coaching, mindfulness, facilitation, and sustainable growth.</p>
         </header>
 
-        {{- if gt (len .Pages) 0 }}
-        {{- with index .Pages 0 }}
-        <article class="blog-featured">
+        {{- $paginator := .Paginate .Pages -}}
+        {{- if gt (len $paginator.Pages) 0 }}
+        <div class="blog-filter">
+            <svg class="blog-filter-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="blog-filter-input" type="search" placeholder="Filter articles..." aria-label="Filter articles" autocomplete="off" />
+        </div>
+        {{- $gridPages := $paginator.Pages -}}
+        {{- if eq $paginator.PageNumber 1 }}
+        {{- with index $paginator.Pages 0 }}
+        <article class="blog-featured" data-filter-item>
             <a href="{{ .RelPermalink }}">
                 <div class="blog-featured-meta">
                     <span class="eyebrow" style="margin:0">Latest Article</span>
@@ -21,11 +28,13 @@
             </a>
         </article>
         {{- end }}
+        {{- $gridPages = after 1 $paginator.Pages -}}
+        {{- end }}
 
-        {{- if gt (len .Pages) 1 }}
+        {{- if gt (len $gridPages) 0 }}
         <div class="blog-grid">
-            {{- range after 1 .Pages }}
-            <article class="blog-card">
+            {{- range $gridPages }}
+            <article class="blog-card" data-filter-item>
                 <a href="{{ .RelPermalink }}">
                     <span class="post-meta">{{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read</span>
                     <h3>{{ .Title }}</h3>
@@ -36,6 +45,44 @@
             {{- end }}
         </div>
         {{- end }}
+
+        <p id="blog-filter-empty" class="blog-filter-empty" hidden>No matching articles found.</p>
+
+        {{- if gt $paginator.TotalPages 1 }}
+        <nav class="pagination" id="blog-pagination" aria-label="Blog pagination">
+            {{- if $paginator.HasPrev }}
+            <a class="btn btn-secondary" href="{{ $paginator.Prev.URL }}">&larr; Newer</a>
+            {{- else }}
+            <span></span>
+            {{- end }}
+            <span class="pagination-status">Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</span>
+            {{- if $paginator.HasNext }}
+            <a class="btn btn-secondary" href="{{ $paginator.Next.URL }}">Older &rarr;</a>
+            {{- else }}
+            <span></span>
+            {{- end }}
+        </nav>
+        {{- end }}
+        <script>
+        (function () {
+            var input = document.getElementById("blog-filter-input");
+            if (!input) return;
+            var items = Array.prototype.slice.call(document.querySelectorAll("[data-filter-item]"));
+            var empty = document.getElementById("blog-filter-empty");
+            var pager = document.getElementById("blog-pagination");
+            input.addEventListener("input", function () {
+                var q = input.value.trim().toLowerCase();
+                var visible = 0;
+                items.forEach(function (el) {
+                    var match = !q || el.textContent.toLowerCase().indexOf(q) !== -1;
+                    el.hidden = !match;
+                    if (match) visible++;
+                });
+                if (empty) empty.hidden = visible > 0;
+                if (pager) pager.hidden = q.length > 0;
+            });
+        })();
+        </script>
         {{- else }}
         <div class="empty-state">
             <p>New articles on coaching, mindfulness, and workshops are coming soon.</p>
