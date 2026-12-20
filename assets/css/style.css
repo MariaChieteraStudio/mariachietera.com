@@ -253,7 +253,8 @@ p { margin: 0 0 1.15em; }
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 24px 42px;
+    max-width: 880px;
+    gap: 24px 44px;
 }
 
 .partner-logo {
@@ -1025,10 +1026,18 @@ p { margin: 0 0 1.15em; }
 
 .footer-links {
     display: flex;
-    gap: 20px;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
 }
 
-.footer-links a { color: var(--ink-muted); }
+.footer-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--ink-muted);
+}
+
 .footer-links a:hover { color: var(--accent); }
 
 /* Responsive */
