@@ -19,4 +19,4 @@ hugo --gc --minify
 
 ## Deployment
 
-Pushing to `master` builds and deploys automatically via [GitHub Actions](.github/workflows/github-pages.yml) to [mariachietera.com](https://mariachietera.com).
+Pushing to `main` builds and deploys automatically via [GitHub Actions](.github/workflows/github-pages.yml) to [mariachietera.com](https://mariachietera.com).
