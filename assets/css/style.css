@@ -398,7 +398,6 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
 }
 
 .partner-logo img {
-    width: auto;
     max-height: 36px;
     object-fit: contain;
 }
@@ -561,7 +560,6 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
 }
 
 .cred-badge img {
-    width: auto;
     max-height: 68px;
     object-fit: contain;
 }
