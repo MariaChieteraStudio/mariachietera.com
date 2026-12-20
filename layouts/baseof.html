@@ -43,14 +43,40 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "{{ site.Title }}",
-      "url": "{{ site.BaseURL }}",
-      "description": "{{ site.Params.description }}",
-      "image": "{{ "images/hero.jpg" | absURL }}",
-      "sameAs": [
-        "https://instagram.com/maria.chietera.coach/",
-        "https://www.linkedin.com/in/mariachietera/"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "{{ site.Title }}",
+          "url": "{{ site.BaseURL }}",
+          "description": "{{ site.Params.description }}"
+        },
+        {
+          "@type": "Person",
+          "name": "{{ site.Title }}",
+          "url": "{{ site.BaseURL }}",
+          "jobTitle": "ICF PCC Coach, Trainer & Mindfulness Teacher",
+          "description": "{{ site.Params.description }}",
+          "image": "{{ "images/hero.jpg" | absURL }}",
+          "email": "mailto:hello@mariachietera.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "London",
+            "addressCountry": "GB"
+          },
+          "knowsLanguage": ["en", "it"],
+          "knowsAbout": [
+            "Executive and Leadership Coaching",
+            "ICF Coach Training",
+            "Mindfulness Meditation",
+            "Yoga",
+            "Sound Healing"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/mariachietera/",
+            "https://instagram.com/maria.chietera.coach/",
+            "https://mariachietera.kit.com/"
+          ]
+        }
       ]
     }
     </script>

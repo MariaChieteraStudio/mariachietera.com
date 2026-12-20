@@ -1,0 +1,33 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+Maria Chietera is an ICF Professional Certified Coach (PCC), Senior Faculty coach trainer, mindfulness meditation teacher (MMTCP), certified yoga teacher (RYT 280h), and IPHM-accredited sound healing practitioner based in London, working in English and Italian both in person and online.
+
+## Core Pages
+
+- [Home]({{ site.BaseURL }}): Overview of coaching, training, and mindfulness & movement practice
+- [Services]({{ "services/" | absURL }}): 1:1 & team coaching, ICF & leadership training, mindfulness meditation, yoga, and sound healing
+- [About]({{ "about/" | absURL }}): Background, experience, and accredited credentials
+- [Testimonials]({{ "testimonials/" | absURL }}): Reflections from coaching clients, mindfulness students, and corporate partners
+- [Blog]({{ "blog/" | absURL }}): Articles on coaching, mindfulness, facilitation, and sustainable growth
+- [Contact]({{ "contact/" | absURL }}): Book a free intro call or send a message (hello@mariachietera.com)
+
+## Services
+
+- **Coaching**: 1:1, leadership, team, and recovery coaching grounded in ICF PCC standards
+- **Training**: ICF ACC/PCC coach training (Senior Faculty at Coaching Outside the Box) and workplace leadership & mindfulness workshops
+- **Stillness & Movement**: Mindfulness meditation & mentoring (MMTCP), private/corporate/pre- and postnatal yoga (RYT 280h), and sound healing (IPHM Accredited)
+
+## Articles
+{{ range where site.RegularPages "Section" "blog" }}
+- [{{ .Title }}]({{ .Permalink }}): {{ (.Description | default .Summary | plainify | truncate 140) }}
+{{- end }}
+
+## Links
+
+- Book an intro call: https://calendar.app.google/BFUdmmTiKWS8cJ9v8
+- Newsletter: https://mariachietera.kit.com/
+- LinkedIn: https://www.linkedin.com/in/mariachietera/
+- Instagram: https://instagram.com/maria.chietera.coach/
+- RSS Feed: {{ "index.xml" | absURL }}

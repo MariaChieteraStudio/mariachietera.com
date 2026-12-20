@@ -4,6 +4,16 @@ title = "Maria Chietera"
 enableRobotsTXT = true
 enableGitInfo = true
 
+[outputFormats]
+  [outputFormats.LLMS]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "LLMS"]
+
 [pagination]
   pagerSize = 10
 
