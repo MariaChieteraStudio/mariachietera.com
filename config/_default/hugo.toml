@@ -1,0 +1,13 @@
+baseURL = "https://mariachietera.com/"
+locale = "en-us"
+title = "Maria Chietera"
+theme = "paper-mod"
+enableRobotsTXT = true
+enableGitInfo = true
+
+[pagination]
+  pagerSize = 10
+
+# [services]
+#   [services.googleAnalytics]
+#     id = "G-P26DYFC5NG"
