@@ -30,3 +30,17 @@
 
     <button class="contact-submit" type="submit">Send Message</button>
 </form>
+<script>
+(function () {
+    var topic = new URLSearchParams(window.location.search).get('topic');
+    var select = document.getElementById('contact-topic');
+    if (topic && select) {
+        for (var i = 0; i < select.options.length; i++) {
+            if (select.options[i].value === topic) {
+                select.selectedIndex = i;
+                break;
+            }
+        }
+    }
+})();
+</script>

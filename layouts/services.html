@@ -1,0 +1,88 @@
+{{- define "main" }}
+<section class="page-article">
+    <div class="container">
+        <header class="page-header container-narrow" style="padding:0">
+            <p class="eyebrow">Services</p>
+            <h1>{{ .Title }}</h1>
+            {{- with .Params.subtitle }}
+            <p class="page-subtitle">{{ . }}</p>
+            {{- end }}
+        </header>
+
+        <div class="service-rows">
+            <section id="coaching" class="service-row">
+                <div class="service-media">
+                    <img src="{{ "images/coaching.jpg" | relURL }}" alt="Maria Chietera coaching online" />
+                </div>
+                <div class="service-body">
+                    <p class="eyebrow">01 · Coaching</p>
+                    <h2>1:1 Coaching &amp; ICF Mentoring</h2>
+                    <p>Support for leaders, professionals, and coaches navigating transitions, clarity, and sustainable performance.</p>
+                    <ul>
+                        <li><strong>Personal &amp; Leadership Coaching:</strong> Structured 1:1 sessions grounded in ICF PCC standards to move forward with clarity and intention.</li>
+                        <li><strong>ICF Mentor Coaching:</strong> Group and individual mentoring for coaches preparing for ACC or PCC credentials (Senior Faculty at <a href="https://www.coachingoutsidethebox.net/" target="_blank" rel="noopener">Coaching Outside the Box</a>).</li>
+                    </ul>
+                    <a class="btn btn-primary" href="{{ "/contact/?topic=Coaching" | relURL }}">Inquire About Coaching</a>
+                </div>
+            </section>
+
+            <section id="mindfulness" class="service-row service-row-reverse">
+                <div class="service-media">
+                    <img src="{{ "images/mindfulness.jpg" | relURL }}" alt="Maria Chietera mindfulness practice" loading="lazy" />
+                </div>
+                <div class="service-body">
+                    <p class="eyebrow">02 · Mindfulness &amp; Recovery</p>
+                    <h2>Mindfulness, Recovery &amp; Sound Healing</h2>
+                    <p>Practical, evidence-based tools to build emotional resilience and grounded presence in everyday life.</p>
+                    <ul>
+                        <li><strong>Mindfulness Meditation:</strong> Guided practice and mentoring rooted in the <a href="https://mmtcp.soundstrue.com/" target="_blank" rel="noopener">MMTCP</a> curriculum.</li>
+                        <li><strong>Recovery Coaching:</strong> Compassionate, structured coaching for habit change and wellbeing (Recovery Coach &amp; Trainer at <a href="https://reframeapp.coach?referral=MARI-988N&referral_type=influencer" target="_blank" rel="noopener">Reframe</a>).</li>
+                        <li><strong>Sound Healing:</strong> Restorative sound bath and nervous-system regulation sessions (<a href="https://www.iphm.co.uk/" target="_blank" rel="noopener">IPHM Accredited</a>).</li>
+                    </ul>
+                    <a class="btn btn-primary" href="{{ "/contact/?topic=Mindfulness+%26+Yoga" | relURL }}">Inquire About Mindfulness</a>
+                </div>
+            </section>
+
+            <section id="movement" class="service-row">
+                <div class="service-media">
+                    <img src="{{ "images/movement.jpg" | relURL }}" alt="Maria Chietera yoga session" loading="lazy" />
+                </div>
+                <div class="service-body">
+                    <p class="eyebrow">03 · Movement</p>
+                    <h2>Movement, Yoga &amp; Corporate Sessions</h2>
+                    <p>Mindful movement designed for real bodies and busy schedules, in London studios, offices, or online.</p>
+                    <ul>
+                        <li><strong>Yoga &amp; Pre-/Postnatal Yoga:</strong> Accessible, alignment-focused sessions (<a href="https://www.yogaalliance.org/" target="_blank" rel="noopener">RYT 280h</a>).</li>
+                        <li><strong>Corporate Wellbeing &amp; Workshops:</strong> Interactive mindfulness, stress-resilience, and team facilitation tailored to your organization.</li>
+                    </ul>
+                    <a class="btn btn-primary" href="{{ "/contact/?topic=Corporate+%2F+Studio+Session" | relURL }}">Inquire About Sessions</a>
+                </div>
+            </section>
+        </div>
+
+        <section class="steps-band">
+            <div class="section-head">
+                <p class="eyebrow">Process</p>
+                <h2>How it works</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-num">01</span>
+                    <h3>Intro Conversation</h3>
+                    <p>Send a message with what you are looking for. We’ll schedule a brief chat to align on goals and fit.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">02</span>
+                    <h3>Tailored Approach</h3>
+                    <p>We agree on cadence, focus areas, and format: 1:1 online, studio, or team workshop.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">03</span>
+                    <h3>Grounded Practice</h3>
+                    <p>Ongoing sessions that translate reflection and stillness into lasting everyday habits.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+{{- end }}

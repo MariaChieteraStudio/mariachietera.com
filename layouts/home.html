@@ -5,7 +5,7 @@
             <p class="eyebrow">London · Training · Coaching · Mindfulness</p>
             <h1>Navigate growth with clarity and presence.</h1>
             <p class="lead">
-                I’m Maria Chietera — Coach, Trainer, and Mindfulness Teacher helping individuals and teams bridge professional excellence and personal wellbeing.
+                I’m Maria Chietera, a Coach, Trainer, and Mindfulness Teacher helping individuals and teams bridge professional excellence and personal wellbeing.
             </p>
             <div class="btn-row">
                 <a class="btn btn-primary" href="{{ "/contact/" | relURL }}">Work With Me</a>
@@ -25,7 +25,7 @@
             <h2>Three pillars of practice</h2>
         </div>
         <div class="cards-3">
-            <article class="pillar-card">
+            <a class="pillar-card" href="{{ "/services/#coaching" | relURL }}">
                 <div class="pillar-img">
                     <img src="{{ "images/coaching.jpg" | relURL }}" alt="Maria Chietera coaching online" loading="lazy" />
                 </div>
@@ -33,8 +33,8 @@
                     <h3>Coaching &amp; ICF Mentoring</h3>
                     <p>1:1 coaching for personal and career clarity, plus ICF credential mentoring as Senior Faculty at Coaching Outside the Box.</p>
                 </div>
-            </article>
-            <article class="pillar-card">
+            </a>
+            <a class="pillar-card" href="{{ "/services/#mindfulness" | relURL }}">
                 <div class="pillar-img">
                     <img src="{{ "images/mindfulness.jpg" | relURL }}" alt="Maria Chietera mindfulness practice" loading="lazy" />
                 </div>
@@ -42,8 +42,8 @@
                     <h3>Mindfulness &amp; Recovery</h3>
                     <p>Evidence-based mindfulness meditation, sound healing, and recovery coaching to build grounded resilience.</p>
                 </div>
-            </article>
-            <article class="pillar-card">
+            </a>
+            <a class="pillar-card" href="{{ "/services/#movement" | relURL }}">
                 <div class="pillar-img">
                     <img src="{{ "images/movement.jpg" | relURL }}" alt="Maria Chietera leading a yoga session" loading="lazy" />
                 </div>
@@ -51,7 +51,7 @@
                     <h3>Movement &amp; Yoga</h3>
                     <p>Private, studio, and corporate yoga, pre- and postnatal movement, and stillness sessions in London and online.</p>
                 </div>
-            </article>
+            </a>
         </div>
         <div class="section-cta">
             <a class="text-link" href="{{ "/services/" | relURL }}">Explore all services &rarr;</a>
@@ -61,6 +61,9 @@
 
 <section class="section section-tinted">
     <div class="container about-band">
+        <div class="about-band-media">
+            <img src="{{ "images/about.jpg" | relURL }}" alt="Maria Chietera reading a journal" loading="lazy" />
+        </div>
         <div class="about-band-copy">
             <p class="eyebrow">About Maria</p>
             <h2>Grounded in science, shaped by stillness.</h2>
@@ -79,7 +82,7 @@
     </div>
 </section>
 
-{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $posts := where site.RegularPages "Section" "blog" -}}
 {{- if gt (len $posts) 0 }}
 <section class="section">
     <div class="container">
@@ -99,7 +102,7 @@
             {{- end }}
         </div>
         <div class="section-cta">
-            <a class="text-link" href="{{ "/posts/" | relURL }}">Read all articles &rarr;</a>
+            <a class="text-link" href="{{ "/blog/" | relURL }}">Read all articles &rarr;</a>
         </div>
     </div>
 </section>
