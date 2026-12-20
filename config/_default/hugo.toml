@@ -9,15 +9,15 @@ enableGitInfo = true
 
 [menu]
   [[menu.main]]
-    identifier = "about"
-    name = "About"
-    url = "/about/"
-    weight = 1
-
-  [[menu.main]]
     identifier = "services"
     name = "Services"
     url = "/services/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
     weight = 2
 
   [[menu.main]]
