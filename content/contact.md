@@ -4,7 +4,7 @@ description: "Get in touch with Maria Chietera for 1:1 coaching, ICF mentoring, 
 draft: false
 ---
 
-Have a question about coaching, mindfulness, yoga sessions, or workshops? Sessions are available in English, Italian, and Spanish, in London or online. Send a message below or email me directly at [hello@mariachietera.com](mailto:hello@mariachietera.com).
+Have a question about coaching, mindfulness, yoga sessions, or workshops? Sessions are available in English and Italian, in London or online. Send a message below or email me directly at [hello@mariachietera.com](mailto:hello@mariachietera.com).
 
 {{< contact-form >}}
 
