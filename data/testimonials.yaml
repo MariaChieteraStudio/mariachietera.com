@@ -1,0 +1,21 @@
+- name: "Anna A."
+  company: "Price & Myers"
+  company_url: "https://www.pricemyers.com/"
+  context: "Corporate Yoga"
+  date: "March 2025"
+  quote: "We have incorporated Maria's corporate yoga classes into our office space for more than a year now, and it has been a great addition. The classes are a great way for our members to connect with each other outside of work projects, fostering a stronger sense of community. The sessions are accessible to all levels, and Maria creates a welcoming and inclusive atmosphere."
+
+- name: "Inês Silva"
+  context: "Coaching & Mindfulness"
+  date: "September 2024"
+  quote: "Since day one, it was so easy to open myself up to Maria. She inspires calmness and creates a super safe environment where I could be myself without judgement. Although we only had four sessions, Maria helped clear the fog so I could see the path in front of me. I also joined her mindfulness classes, and the exercises feel so natural that I practise them every day. Needless to say, I could not recommend Maria enough."
+
+- name: "Ivana Atasanova"
+  context: "1:1 Coaching"
+  date: "March 2024"
+  quote: "Maria is a beautiful soul full of kindness and compassion, with great observation skills. She raises the right questions and guides you to find the answers within yourself. In five sessions with her, I gained valuable insights into understanding myself, identifying my desires, and granting myself the freedom to pursue a fulfilling career path. I recommend her wholeheartedly to anyone seeking clarity and personal growth."
+
+- name: "Chiara Ottaiano"
+  context: "Mindfulness Coaching"
+  date: "September 2023"
+  quote: "Maria possesses a delightful voice and exudes a serene and empathetic demeanor which makes me feel immediately comfortable. Throughout all sessions, she has consistently offered unwavering support, nurturing a profound bond between us. Her abundant empathy, remarkable listening skills, and thoughtful guidance touch me deeply. I am deeply grateful for her guidance and the transformative journey we embarked on together."
