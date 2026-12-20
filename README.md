@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://mariachietera.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="static/brand/logo-wordmark-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="static/brand/logo-wordmark-light.svg">
-      <img alt="Maria Chietera" src="static/brand/logo-wordmark-light.svg" height="48">
-    </picture>
+    <img alt="Maria Chietera" src="static/brand/logo-tile-512.png" width="72" height="72">
   </a>
 </p>
 
