@@ -1,6 +1,6 @@
 # mariachietera.com
 
-Website for Maria Chietera (Training, Coaching, Mindfulness) built with [Hugo](https://gohugo.io/) and [PaperMod](https://github.com/adityatelange/hugo-PaperMod), deployed to GitHub Pages.
+Website for Maria Chietera (Training, Coaching, Mindfulness) built with [Hugo](https://gohugo.io/) and deployed to GitHub Pages.
 
 ## Local Development
 
