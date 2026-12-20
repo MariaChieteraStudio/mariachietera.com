@@ -82,28 +82,42 @@
     </div>
 </section>
 
-{{- with hugo.Data.testimonials }}
+{{- $featured := where hugo.Data.testimonials "featured" true -}}
+{{- if gt (len $featured) 0 }}
 <section class="section">
     <div class="container">
-        <div class="section-head">
-            <p class="eyebrow">Testimonials</p>
-            <h2>Kind words from clients</h2>
+        <div class="section-head-row">
+            <div class="section-head" style="margin-bottom:0">
+                <p class="eyebrow">Testimonials</p>
+                <h2>Kind words from clients</h2>
+            </div>
+            <a class="text-link" href="{{ "/testimonials/" | relURL }}">Read all {{ len hugo.Data.testimonials }} testimonials &rarr;</a>
         </div>
         <div class="testimonial-grid">
-            {{- range . }}
+            {{- range $featured }}
             <figure class="testimonial-card">
                 <blockquote>
                     <p>&ldquo;{{ .quote }}&rdquo;</p>
                 </blockquote>
                 <figcaption class="testimonial-author">
-                    <strong>{{ .name }}</strong>
-                    <span>
-                        {{- if .company -}}
-                            {{- if .company_url }}<a href="{{ .company_url }}" target="_blank" rel="noopener">{{ .company }}</a>{{ else }}{{ .company }}{{ end }} · {{ .context }}
-                        {{- else -}}
-                            {{ .context }}
-                        {{- end -}}
-                    </span>
+                    {{- if .avatar }}
+                    <img class="testimonial-avatar" src="{{ .avatar | relURL }}" alt="{{ .name }}" width="44" height="44" loading="lazy" />
+                    {{- else if .initials }}
+                    <span class="testimonial-avatar testimonial-initials" aria-hidden="true">{{ .initials }}</span>
+                    {{- end }}
+                    <div class="testimonial-author-info">
+                        <strong>{{ .name }}</strong>
+                        <span>
+                            {{- if .company -}}
+                                {{- if .company_url }}<a href="{{ .company_url }}" target="_blank" rel="noopener">{{ .company }}</a>{{ else }}{{ .company }}{{ end -}}
+                                {{- if .location }}, {{ .location }}{{ end }} · {{ if .service_url }}<a href="{{ .service_url | relURL }}">{{ .context }}</a>{{ else }}{{ .context }}{{ end }}
+                            {{- else if .role -}}
+                                {{ .role }} · {{ if .service_url }}<a href="{{ .service_url | relURL }}">{{ .context }}</a>{{ else }}{{ .context }}{{ end }}
+                            {{- else -}}
+                                {{ if .service_url }}<a href="{{ .service_url | relURL }}">{{ .context }}</a>{{ else }}{{ .context }}{{ end }}
+                            {{- end -}}
+                        </span>
+                    </div>
                 </figcaption>
             </figure>
             {{- end }}
@@ -114,25 +128,27 @@
 
 {{- $posts := where site.RegularPages "Section" "blog" -}}
 {{- if gt (len $posts) 0 }}
-<section class="section">
+<section class="section section-tinted">
     <div class="container">
-        <div class="section-head">
-            <p class="eyebrow">Journal</p>
-            <h2>Latest writing</h2>
+        <div class="section-head-row">
+            <div class="section-head" style="margin-bottom:0">
+                <p class="eyebrow">Journal</p>
+                <h2>Latest writing</h2>
+            </div>
+            <a class="text-link" href="{{ "/blog/" | relURL }}">Read all articles &rarr;</a>
         </div>
-        <div class="post-list">
+        <div class="journal-list">
             {{- range first 3 $posts }}
-            <article class="post-row">
+            <article class="journal-row">
                 <a href="{{ .RelPermalink }}">
-                    <h3>{{ .Title }}</h3>
-                    {{- with .Summary }}<p>{{ . | plainify | truncate 160 }}</p>{{ end }}
-                    <span class="post-meta">{{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read</span>
+                    <div class="journal-row-main">
+                        <span class="post-meta">{{ .Date.Format "Jan 2, 2006" }} · {{ .ReadingTime }} min read</span>
+                        <h3>{{ .Title }}</h3>
+                    </div>
+                    <span class="journal-arrow" aria-hidden="true">&rarr;</span>
                 </a>
             </article>
             {{- end }}
-        </div>
-        <div class="section-cta">
-            <a class="text-link" href="{{ "/blog/" | relURL }}">Read all articles &rarr;</a>
         </div>
     </div>
 </section>
