@@ -7,18 +7,22 @@
     {{- $desc := .Description | default .Summary | default site.Params.description | plainify | truncate 160 -}}
     <meta name="description" content="{{ $desc }}" />
     <meta name="author" content="{{ site.Params.author }}" />
+    <meta name="theme-color" content="#f9f6f1" />
     <link rel="canonical" href="{{ .Permalink }}" />
     <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}" />
 
+    {{- $ogImage := (.Params.image | default "images/hero.jpg") | absURL -}}
+    <meta property="og:site_name" content="{{ site.Title }}" />
+    <meta property="og:locale" content="en_GB" />
     <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}" />
     <meta property="og:description" content="{{ $desc }}" />
-    <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
+    <meta property="og:type" content="{{ if eq .Section "blog" }}article{{ else }}website{{ end }}" />
     <meta property="og:url" content="{{ .Permalink }}" />
-    <meta property="og:image" content="{{ "images/hero.jpg" | absURL }}" />
+    <meta property="og:image" content="{{ $ogImage }}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}" />
     <meta name="twitter:description" content="{{ $desc }}" />
-    <meta name="twitter:image" content="{{ "images/hero.jpg" | absURL }}" />
+    <meta name="twitter:image" content="{{ $ogImage }}" />
 
     {{- with .OutputFormats.Get "RSS" }}
     <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}" />
@@ -44,6 +48,24 @@
         "https://instagram.com/maria.chietera.coach/",
         "https://www.linkedin.com/in/mariachietera/"
       ]
+    }
+    </script>
+    {{- else if and .IsPage (eq .Section "blog") }}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": {{ .Title | jsonify }},
+      "description": {{ $desc | jsonify }},
+      "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}",
+      "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}",
+      "mainEntityOfPage": "{{ .Permalink }}",
+      "image": "{{ $ogImage }}",
+      "author": {
+        "@type": "Person",
+        "name": "{{ site.Params.author }}",
+        "url": "{{ site.BaseURL }}"
+      }
     }
     </script>
     {{- end }}

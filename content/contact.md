@@ -1,5 +1,6 @@
 ---
 title: "Contact"
+description: "Get in touch with Maria Chietera for 1:1 coaching, ICF mentoring, mindfulness, yoga, or corporate workshops in London and online."
 draft: false
 ---
 
