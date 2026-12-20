@@ -32,6 +32,6 @@ enableGitInfo = true
     url = "/contact/"
     weight = 4
 
-# [services]
-#   [services.googleAnalytics]
-#     id = "G-P26DYFC5NG"
+[services]
+  [services.googleAnalytics]
+    id = "G-P26DYFC5NG"
