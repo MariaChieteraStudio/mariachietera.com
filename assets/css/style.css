@@ -1336,6 +1336,35 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
         padding: 22px 20px;
         gap: 18px;
     }
+
+    .booking-card-action,
+    .booking-card-action .btn {
+        width: 100%;
+    }
+
+    .booking-dialog {
+        width: 96vw;
+        height: 88dvh;
+        border-radius: 12px;
+    }
+
+    .booking-dialog-bar {
+        padding: 12px 14px;
+        gap: 10px;
+    }
+
+    .booking-dialog-title {
+        font-size: 0.98rem;
+        gap: 8px;
+    }
+
+    .booking-dialog-actions {
+        gap: 10px;
+    }
+
+    .booking-dialog-ext {
+        font-size: 0.78rem;
+    }
 }
 
 .contact-form {
