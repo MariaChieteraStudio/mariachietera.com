@@ -1,0 +1,56 @@
+{{- $embedUrl := .Get "embed" -}}
+{{- $directUrl := .Get "url" | default $embedUrl -}}
+<div class="booking-card booking-card-compact">
+    <div class="booking-card-copy">
+        <p class="eyebrow" style="margin-bottom:6px">Intro Conversation</p>
+        <h2 style="margin:0 0 6px; font-size:1.55rem">Book a free intro call</h2>
+        <p style="margin:0; font-size:0.94rem; color:var(--ink-muted)">
+            Pick a time directly on my calendar. A Google Meet link is included automatically.
+        </p>
+    </div>
+    <div class="booking-card-action">
+        <button type="button" class="btn btn-primary" id="open-booking-dialog">Book an intro call</button>
+    </div>
+</div>
+
+<dialog id="booking-dialog" class="booking-dialog" aria-label="Book an intro call with Maria Chietera">
+    <div class="booking-dialog-bar">
+        <div class="booking-dialog-title">
+            <img src="{{ "images/logo-mark.svg" | relURL }}" alt="" width="22" height="22" aria-hidden="true" />
+            <span>Book an intro call</span>
+        </div>
+        <div class="booking-dialog-actions">
+            <a class="booking-dialog-ext" href="{{ $directUrl }}" target="_blank" rel="noopener">Open in new tab &#8599;</a>
+            <button type="button" class="booking-dialog-close" id="close-booking-dialog" aria-label="Close">&times;</button>
+        </div>
+    </div>
+    <iframe
+        id="booking-iframe"
+        data-src="{{ $embedUrl }}"
+        title="Book an intro call with Maria Chietera"
+        frameborder="0"
+    ></iframe>
+</dialog>
+
+<script>
+(function () {
+    var openBtn = document.getElementById("open-booking-dialog");
+    var closeBtn = document.getElementById("close-booking-dialog");
+    var dialog = document.getElementById("booking-dialog");
+    var frame = document.getElementById("booking-iframe");
+    if (!openBtn || !dialog || !frame) return;
+
+    openBtn.addEventListener("click", function () {
+        if (!frame.getAttribute("src")) {
+            frame.setAttribute("src", frame.getAttribute("data-src"));
+        }
+        dialog.showModal();
+    });
+    if (closeBtn) {
+        closeBtn.addEventListener("click", function () { dialog.close(); });
+    }
+    dialog.addEventListener("click", function (e) {
+        if (e.target === dialog) dialog.close();
+    });
+})();
+</script>
