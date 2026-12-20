@@ -401,6 +401,54 @@ p { margin: 0 0 1.15em; }
     font-size: 1.1rem;
 }
 
+.cred-strip {
+    margin-top: 56px;
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.cred-badge-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px 48px;
+}
+
+.cred-badge {
+    display: inline-flex;
+    align-items: center;
+    opacity: 0.9;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.cred-badge:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+.cred-badge img {
+    width: auto;
+    max-height: 68px;
+    object-fit: contain;
+}
+
+.cred-badge-blend img {
+    mix-blend-mode: multiply;
+}
+
+.cred-strip + .steps-band {
+    margin-top: 56px;
+    padding-top: 0;
+    border-top: none;
+}
+
 .about-authority-band {
     margin-top: 72px;
     padding-top: 64px;
@@ -802,6 +850,45 @@ p { margin: 0 0 1.15em; }
 }
 
 /* Blog list page */
+.blog-filter {
+    position: relative;
+    max-width: 380px;
+    margin-bottom: 28px;
+}
+
+.blog-filter-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--ink-muted);
+    pointer-events: none;
+}
+
+.blog-filter input {
+    width: 100%;
+    padding: 10px 16px 10px 40px;
+    font: inherit;
+    font-size: 0.94rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+}
+
+.blog-filter input:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: var(--bg);
+    box-shadow: 0 0 0 3px rgba(35, 77, 55, 0.12);
+}
+
+.blog-filter-empty {
+    margin: 24px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.96rem;
+}
+
 .blog-featured {
     margin-bottom: 32px;
 }
@@ -891,6 +978,21 @@ p { margin: 0 0 1.15em; }
 }
 
 .post-meta { font-size: 0.84rem; color: var(--ink-muted); }
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 44px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+}
+
+.pagination-status {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+}
 
 .empty-state {
     padding: 48px 28px;
@@ -1047,6 +1149,8 @@ p { margin: 0 0 1.15em; }
     .hero-media { order: -1; max-width: 480px; }
     .hero-media img { aspect-ratio: 4 / 3; object-position: center 22%; }
     .cards-3, .steps-grid, .testimonial-grid, .blog-grid { grid-template-columns: 1fr; }
+    .cred-badge-row { gap: 22px 32px; }
+    .cred-badge img { max-height: 54px; }
     .about-band, .service-row, .about-intro, .about-authority-grid { grid-template-columns: 1fr; gap: 28px; }
     .service-row-reverse .service-media { order: 0; }
     .about-band-media, .about-intro-media { max-width: 380px; }
