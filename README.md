@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://mariachietera.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="static/brand/logo-wordmark-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="static/brand/logo-wordmark-light.svg">
+      <img alt="Maria Chietera" src="static/brand/logo-wordmark-light.svg" height="48">
+    </picture>
+  </a>
+</p>
+
 # mariachietera.com
 
 Website for Maria Chietera (Training, Coaching, Mindfulness) built with [Hugo](https://gohugo.io/) and deployed to GitHub Pages.
