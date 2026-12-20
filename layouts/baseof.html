@@ -9,7 +9,10 @@
     <meta name="author" content="{{ site.Params.author }}" />
     <meta name="theme-color" content="#f9f6f1" />
     <link rel="canonical" href="{{ .Permalink }}" />
+    <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}" />
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | relURL }}" />
 
     {{- $ogImage := (.Params.image | default "images/hero.jpg") | absURL -}}
     <meta property="og:site_name" content="{{ site.Title }}" />
