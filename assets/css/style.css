@@ -609,6 +609,16 @@ p { margin: 0 0 1.15em; }
 .contact-submit:hover { background: var(--accent-hover); }
 .contact-hp { display: none; }
 
+.contact-notice {
+    margin: 24px 0 0;
+    padding: 16px 20px;
+    background: rgba(35, 77, 55, 0.08);
+    border: 1px solid rgba(35, 77, 55, 0.25);
+    border-radius: 12px;
+    color: var(--accent);
+    font-size: 0.95rem;
+}
+
 /* Footer */
 .site-footer {
     border-top: 1px solid var(--border);
