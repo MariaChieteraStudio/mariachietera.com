@@ -467,9 +467,8 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
     object-position: center 25%;
 }
 
-.pillar-img img.img-pos-right,
-.service-media img.img-pos-right {
-    object-position: 82% 20%;
+.pillar-img img.img-pos-top {
+    object-position: center 12%;
 }
 
 .pillar-img img.img-pos-low,
