@@ -5,7 +5,7 @@ description: "Get in touch with Maria Chietera for 1:1 coaching, ICF training, m
 draft: false
 ---
 
-Have a question about coaching, training, mindfulness, yoga sessions, or workshops? Book an intro call directly below, or send a message if you prefer email ([hello@mariachietera.com](mailto:hello@mariachietera.com)). Sessions are available in English and Italian, in London or online.
+Have a question about coaching, training, mindfulness, or workshops? Sessions are available in English and Italian, in London or online. Book a call below, send a message, or email me at [hello@mariachietera.com](mailto:hello@mariachietera.com).
 
 {{< google-booking embed="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2NYwCDBRwT58EZftukE3O_o0qFqCItqxLpdCzr5qmxA7DNOCR2rRkF_bRJRjjR5mYSlt12XG6w?gv=true" url="https://calendar.app.google/BFUdmmTiKWS8cJ9v8" >}}
 
