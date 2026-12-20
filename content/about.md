@@ -20,7 +20,7 @@ My style is warm, straightforward, and practical. No jargon, just good questions
 
 ### How I Work
 
-Whether we meet for 1:1 coaching, ICF mentoring, mindfulness, or yoga, my goal is the same: to help you slow down enough to see clearly and take steady, realistic next steps.
+Whether we meet for 1:1 coaching, ICF training, mindfulness, or yoga, my goal is the same: to help you slow down enough to see clearly and take steady, realistic next steps.
 
 - **Structured clarity:** Honest inquiry and simple frameworks that help untangle complex decisions without feeling rigid.
 - **Grounded mindfulness:** Practical, evidence-based tools you can use in the middle of a busy week, not just on a meditation cushion.
@@ -32,7 +32,7 @@ Whether we meet for 1:1 coaching, ICF mentoring, mindfulness, or yoga, my goal i
 
 Alongside my private 1:1 practice, I work with organisations and training programmes:
 
-- **Coaching Education:** Senior Faculty at [Coaching Outside the Box](https://www.coachingoutsidethebox.net/), training and mentoring coaches towards their ICF credentials.
+- **Coaching Education:** Senior Faculty at [Coaching Outside the Box](https://www.coachingoutsidethebox.net/), training coaches towards their ICF credentials.
 - **Recovery & Mindfulness:** Recovery Coach, Trainer, and Mindfulness Teacher at [Reframe](https://reframeapp.coach?referral=MARI-988N&referral_type=influencer).
 - **Corporate & Studio Movement:** Leading yoga, mindfulness, and wellbeing sessions in London studios and offices, including long-running corporate classes at [Price & Myers](https://www.pricemyers.com/).
 
