@@ -2,6 +2,42 @@
 
 Website for Maria Chietera (Training, Coaching, Mindfulness) built with [Hugo](https://gohugo.io/) and deployed to GitHub Pages.
 
+## Where to Edit Content
+
+| What you want to update | File or folder |
+| --- | --- |
+| Blog articles | [`content/blog/`](content/blog/) |
+| Testimonials (Home & `/testimonials`) | [`data/testimonials.yaml`](data/testimonials.yaml) |
+| Home page (Hero, partner logos, pillars) | [`layouts/home.html`](layouts/home.html) |
+| Services page | [`layouts/services.html`](layouts/services.html) |
+| About page (bio, experience, credentials, badges) | [`layouts/about.html`](layouts/about.html) |
+| Contact page & email form | [`content/contact.md`](content/contact.md) and [`layouts/_shortcodes/contact-form.html`](layouts/_shortcodes/contact-form.html) |
+| Brand Guidelines page | [`layouts/brand.html`](layouts/brand.html) |
+| Site navigation & title | [`config/_default/hugo.toml`](config/_default/hugo.toml) |
+| Photos, logos & badges | [`static/images/`](static/images/) |
+| Downloadable brand kit assets | [`static/brand/`](static/brand/) |
+| Styles & colours | [`assets/css/style.css`](assets/css/style.css) |
+
+### Adding a New Blog Post
+
+Create a new `.md` file in [`content/blog/`](content/blog/) (for example `content/blog/my-new-post.md`) with this header:
+
+```markdown
+---
+title: "Your article title"
+date: 2026-12-20T09:00:00Z
+draft: false
+---
+
+Write your article here...
+```
+
+Set `draft: true` to keep an article hidden until ready to publish.
+
+### Adding a Testimonial
+
+Add a new entry to [`data/testimonials.yaml`](data/testimonials.yaml). Set `featured: true` to show it in the 3-card row on the Home page (all entries appear on `/testimonials/`).
+
 ## Local Development
 
 Requires [Hugo](https://gohugo.io/installation/) (extended):
