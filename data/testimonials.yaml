@@ -1,21 +1,74 @@
-- name: "Anna A."
-  company: "Price & Myers"
-  company_url: "https://www.pricemyers.com/"
-  context: "Corporate Yoga"
-  date: "March 2025"
-  quote: "We have incorporated Maria's corporate yoga classes into our office space for more than a year now, and it has been a great addition. The classes are a great way for our members to connect with each other outside of work projects, fostering a stronger sense of community. The sessions are accessible to all levels, and Maria creates a welcoming and inclusive atmosphere."
-
 - name: "Inês Silva"
+  initials: "IS"
+  featured: true
+  role: "Project Manager, London"
   context: "Coaching & Mindfulness"
+  service_url: "/services/#coaching"
   date: "September 2024"
-  quote: "Since day one, it was so easy to open myself up to Maria. She inspires calmness and creates a super safe environment where I could be myself without judgement. Although we only had four sessions, Maria helped clear the fog so I could see the path in front of me. I also joined her mindfulness classes, and the exercises feel so natural that I practise them every day. Needless to say, I could not recommend Maria enough."
+  quote: "Maria creates a calm, safe space where I could be myself without judgement. In just four sessions she helped clear the fog so I could see my path forward, and I still practise her mindfulness exercises every day."
+  full_quote: |
+    From day one, it was easy to open up to Maria. She brings genuine kindness and calmness, creating a safe space where I could be myself without judgement. In just four sessions, she helped me dig into the root issues and clear the fog so I could see the path ahead.
 
-- name: "Ivana Atasanova"
-  context: "1:1 Coaching"
-  date: "March 2024"
-  quote: "Maria is a beautiful soul full of kindness and compassion, with great observation skills. She raises the right questions and guides you to find the answers within yourself. In five sessions with her, I gained valuable insights into understanding myself, identifying my desires, and granting myself the freedom to pursue a fulfilling career path. I recommend her wholeheartedly to anyone seeking clarity and personal growth."
+    I also joined her mindfulness classes to build tools for managing anxiety. The exercises feel natural enough to practise every day, whether calming my mind or preparing for a challenging meeting. I could not recommend Maria enough.
 
 - name: "Chiara Ottaiano"
+  avatar: "images/testimonials/chiara.jpg"
+  featured: true
+  role: "Customer Success Manager, Berlin"
   context: "Mindfulness Coaching"
+  service_url: "/services/#mindfulness"
   date: "September 2023"
-  quote: "Maria possesses a delightful voice and exudes a serene and empathetic demeanor which makes me feel immediately comfortable. Throughout all sessions, she has consistently offered unwavering support, nurturing a profound bond between us. Her abundant empathy, remarkable listening skills, and thoughtful guidance touch me deeply. I am deeply grateful for her guidance and the transformative journey we embarked on together."
+  quote: "Maria exudes a serene, empathetic presence that put me at ease from the very first session. Her listening skills and thoughtful guidance made our coaching journey truly transformative."
+  full_quote: |
+    I began mindfulness coaching with Maria with an open mind, and her serene, empathetic presence put me at ease immediately. Across every session, she offered unwavering support, remarkable listening skills, and thoughtful guidance that helped me gain lasting insights. I am deeply grateful for the transformative journey we shared and highly recommend her to anyone seeking positive change.
+
+- name: "Anna N."
+  avatar: "images/testimonials/anna.jpg"
+  featured: true
+  company: "Price & Myers"
+  company_url: "https://www.pricemyers.com/"
+  location: "London"
+  context: "Corporate Yoga"
+  service_url: "/services/#movement"
+  date: "March 2025"
+  quote: "We have incorporated Maria's corporate yoga classes into our office space for over a year. The sessions are accessible to all levels, and Maria creates a welcoming atmosphere that fosters a real sense of community."
+  full_quote: |
+    We have incorporated Maria's corporate yoga classes into our office space for more than a year now, and it has been a great addition. The classes help our team connect outside of work projects, fostering a stronger sense of community. Sessions are accessible to all levels, Maria creates a welcoming and inclusive atmosphere, and we plan to continue offering them regularly.
+
+- name: "Ivana Atasanova"
+  initials: "IA"
+  role: "Account Manager, Berlin"
+  context: "1:1 Coaching"
+  service_url: "/services/#coaching"
+  date: "March 2024"
+  quote: "Maria is warm, observant, and knows how to ask the right questions so you find the answers within yourself. In five sessions, I gained clarity on what I truly wanted and the confidence to pursue a more fulfilling career path. I recommend her wholeheartedly to anyone seeking clarity and personal growth."
+
+- name: "Jamie Collins"
+  initials: "JC"
+  role: "Scrum Master & Product Owner"
+  context: "ICF Coaching"
+  service_url: "/services/#coaching"
+  date: "June 2023"
+  quote: "I highly recommend Maria as an exceptional ICF coach. Her dedication to helping individuals grow and thrive is inspiring. Having personally seen the positive impact of her work, I wholeheartedly endorse her as a skilled coaching professional."
+
+- name: "Noel Viehmeyer"
+  initials: "NV"
+  role: "Agile Coach & Co-Founder"
+  company: "beya"
+  company_url: "https://beya.works/"
+  context: "Team & Agile Coaching"
+  service_url: "/services/#coaching"
+  date: "March 2023"
+  quote: "Maria has been a pleasure to work with. She is knowledgeable, driven, and curious, and has successfully helped teams navigate rapid change. She cares deeply for people while keeping focus on results. Her coaching skills are a real asset to any company, team, or individual."
+
+- name: "Shikha Shukla"
+  initials: "SS"
+  role: "Product Leader"
+  context: "Coaching & Mindfulness"
+  service_url: "/services/#coaching"
+  date: "May 2022"
+  quote: "Maria was the most helpful coach I have ever worked with."
+  full_quote: |
+    When Maria was an Agile coach at Fit Analytics (Snapchat), she did more than coach our teams; she taught us agile principles that stuck.
+
+    I also benefited greatly from her mindfulness coaching in both my career and personal life. Rather than handing out answers, she helps you develop your own. Maria was the most helpful coach I have ever worked with.

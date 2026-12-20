@@ -1,0 +1,49 @@
+{{- define "main" }}
+<section class="page-article">
+    <div class="container container-narrow">
+        <header class="page-header">
+            <p class="eyebrow">Kind Words</p>
+            <h1>{{ .Title }}</h1>
+            <p class="page-subtitle">Reflections from 1:1 coaching clients, mindfulness students, agile teams, and corporate yoga partners.</p>
+        </header>
+
+        <div class="testimonials-full-list">
+            {{- range hugo.Data.testimonials }}
+            <figure class="testimonial-card testimonial-full-card">
+                <blockquote>
+                    {{- $text := .full_quote | default .quote -}}
+                    {{- $text | markdownify -}}
+                </blockquote>
+                <figcaption class="testimonial-author">
+                    {{- if .avatar }}
+                    <img class="testimonial-avatar" src="{{ .avatar | relURL }}" alt="{{ .name }}" width="44" height="44" loading="lazy" />
+                    {{- else if .initials }}
+                    <span class="testimonial-avatar testimonial-initials" aria-hidden="true">{{ .initials }}</span>
+                    {{- end }}
+                    <div class="testimonial-author-info">
+                        <strong>{{ .name }}</strong>
+                        <span>
+                            {{- if .company -}}
+                                {{- if .role }}{{ .role }}, {{ end -}}
+                                {{- if .company_url }}<a href="{{ .company_url }}" target="_blank" rel="noopener">{{ .company }}</a>{{ else }}{{ .company }}{{ end -}}
+                                {{- if .location }}, {{ .location }}{{ end }} · {{ if .service_url }}<a href="{{ .service_url | relURL }}">{{ .context }}</a>{{ else }}{{ .context }}{{ end }}
+                            {{- else if .role -}}
+                                {{ .role }} · {{ if .service_url }}<a href="{{ .service_url | relURL }}">{{ .context }}</a>{{ else }}{{ .context }}{{ end }}
+                            {{- else -}}
+                                {{ if .service_url }}<a href="{{ .service_url | relURL }}">{{ .context }}</a>{{ else }}{{ .context }}{{ end }}
+                            {{- end -}}
+                        </span>
+                    </div>
+                </figcaption>
+            </figure>
+            {{- end }}
+        </div>
+
+        <section class="cta-box" style="margin-top: 56px;">
+            <h2>Ready to start a conversation?</h2>
+            <p>Whether you are exploring 1:1 coaching, ICF mentoring, or a session for your team, I would love to hear from you.</p>
+            <a class="btn btn-primary" href="{{ "/contact/" | relURL }}">Get in Touch</a>
+        </section>
+    </div>
+</section>
+{{- end }}
