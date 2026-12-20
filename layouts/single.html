@@ -2,7 +2,7 @@
 <article class="page-article">
     <div class="container container-narrow">
         <header class="page-header">
-            {{- if eq .Section "posts" }}
+            {{- if eq .Section "blog" }}
             <p class="eyebrow">{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} min read</p>
             {{- end }}
             <h1>{{ .Title }}</h1>
@@ -20,6 +20,18 @@
         <div class="prose">
             {{ .Content }}
         </div>
+
+        {{- if eq .Section "blog" }}
+        <aside class="post-cta">
+            <h2>Interested in working together?</h2>
+            <p>I offer 1:1 coaching, ICF mentoring, mindfulness, and yoga in London and online.</p>
+            <div class="btn-row">
+                <a class="btn btn-primary" href="{{ "/contact/" | relURL }}">Get in Touch</a>
+                <a class="btn btn-secondary" href="{{ "/services/" | relURL }}">Explore Services</a>
+            </div>
+        </aside>
+        <p class="post-back"><a class="text-link" href="{{ "/blog/" | relURL }}">&larr; Back to all articles</a></p>
+        {{- end }}
     </div>
 </article>
 {{- end }}

@@ -21,9 +21,9 @@ enableGitInfo = true
     weight = 2
 
   [[menu.main]]
-    identifier = "posts"
+    identifier = "blog"
     name = "Blog"
-    url = "/posts/"
+    url = "/blog/"
     weight = 3
 
   [[menu.main]]
