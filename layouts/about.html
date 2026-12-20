@@ -1,0 +1,115 @@
+{{- define "main" }}
+<section class="page-article">
+    <div class="container">
+        <div class="about-intro">
+            <div class="about-intro-media">
+                <img src="{{ "images/about.jpg" | relURL }}" alt="Maria Chietera sitting calmly in a sunlit studio" />
+            </div>
+            <div class="about-intro-copy">
+                <p class="eyebrow">About Maria</p>
+                <h1>Hi, I’m Maria.</h1>
+                <p class="lead">
+                    I am a coach, trainer, and mindfulness teacher based in London, working with individuals and teams in person and online.
+                </p>
+                <p>
+                    I started out in computer science and AI, which taught me to love clear thinking and good structure. Over time, though, I got much more interested in people: how we make sense of change, handle pressure, and actually look after ourselves while doing work we care about.
+                </p>
+                <p>
+                    My style is warm, straightforward, and practical. No jargon, just good questions and a calm space to think.
+                </p>
+                <div class="btn-row">
+                    <a class="btn btn-primary" href="{{ "/contact/" | relURL }}">Get in Touch</a>
+                    <a class="btn btn-secondary" href="{{ "/testimonials/" | relURL }}">Read Testimonials</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="steps-band">
+            <div class="section-head">
+                <p class="eyebrow">Approach</p>
+                <h2>How I work</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-num">01</span>
+                    <h3>Structured clarity</h3>
+                    <p>Honest inquiry and simple frameworks that help untangle complex decisions without feeling rigid.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">02</span>
+                    <h3>Grounded mindfulness</h3>
+                    <p>Practical, evidence-based tools you can use in the middle of a busy week, not just on a meditation cushion.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-num">03</span>
+                    <h3>Warmth without pressure</h3>
+                    <p>A calm, non-judgemental space where you do not need to have everything figured out before we begin.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-authority-band">
+            <div class="about-authority-grid">
+                <div class="about-authority-col">
+                    <p class="eyebrow">Experience</p>
+                    <h2>Where I coach &amp; teach</h2>
+                    <ul class="authority-list">
+                        <li>
+                            <strong>Coaching &amp; Education</strong>
+                            <span>Senior Faculty at <a href="https://www.coachingoutsidethebox.net/" target="_blank" rel="noopener">Coaching Outside the Box</a> and collaborating coach with <a href="https://coachello.ai/" target="_blank" rel="noopener">Coachello</a>.</span>
+                        </li>
+                        <li>
+                            <strong>Recovery &amp; Mindfulness</strong>
+                            <span>Recovery Coach, Trainer, and Mindfulness Teacher at <a href="https://reframeapp.coach?referral=MARI-988N&referral_type=influencer" target="_blank" rel="noopener">Reframe</a>, collaborating with the <a href="https://neuromindfulnessinstitute.com/" target="_blank" rel="noopener">NeuroMindfulness Institute</a>.</span>
+                        </li>
+                        <li>
+                            <strong>Corporate &amp; Studio Movement</strong>
+                            <span>Yoga, mindfulness, and wellbeing sessions in London studios and offices, including <a href="https://www.pricemyers.com/" target="_blank" rel="noopener">Price &amp; Myers</a> and <a href="https://www.better.org.uk/leisure-centre/london/bexley/better-gym-bexleyheath" target="_blank" rel="noopener">Better</a>.</span>
+                        </li>
+                        <li>
+                            <strong>Tech &amp; Agile Coaching</strong>
+                            <span>Previously Agile Coach with teams at <a href="https://www.snap.com/" target="_blank" rel="noopener">Snap Inc.</a>, <a href="https://www.fitanalytics.com/" target="_blank" rel="noopener">Fit Analytics</a>, and <a href="https://www.kleinanzeigen.de/" target="_blank" rel="noopener">eBay Kleinanzeigen</a>.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="about-authority-col">
+                    <p class="eyebrow">Background</p>
+                    <h2>Education &amp; credentials</h2>
+                    <ul class="credential-timeline">
+                        <li>
+                            <span class="cred-year">2026</span>
+                            <span>Sound Healing Practitioner (<a href="https://www.iphm.co.uk/" target="_blank" rel="noopener">IPHM Accredited</a>)</span>
+                        </li>
+                        <li>
+                            <span class="cred-year">2024</span>
+                            <span><a href="https://coachingfederation.org/credentials-and-standards/pcc-paths" target="_blank" rel="noopener">ICF Professional Certified Coach (PCC)</a></span>
+                        </li>
+                        <li>
+                            <span class="cred-year">2024</span>
+                            <span><a href="https://mmtcp.soundstrue.com/" target="_blank" rel="noopener">Mindfulness Meditation Teacher (MMTCP)</a> &amp; Mentor (MMT)</span>
+                        </li>
+                        <li>
+                            <span class="cred-year">2023</span>
+                            <span>Certified Yoga Teacher &amp; Pre- and Postnatal Yoga (<a href="https://www.yogaalliance.org/" target="_blank" rel="noopener">RYT 280h</a>)</span>
+                        </li>
+                        <li>
+                            <span class="cred-year">2016</span>
+                            <span>M.Sc. in Computer Science, <a href="https://www.unitn.it/en" target="_blank" rel="noopener">University of Trento</a></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-box" style="margin-top: 64px;">
+            <h2>Ready to start a conversation?</h2>
+            <p>Whether you are exploring 1:1 coaching, ICF mentoring, or a mindfulness or yoga session, we can start with a relaxed intro call.</p>
+            <div class="btn-row" style="justify-content: center;">
+                <a class="btn btn-primary" href="{{ "/contact/" | relURL }}">Get in Touch</a>
+                <a class="btn btn-secondary" href="{{ "/services/" | relURL }}">Explore Services</a>
+            </div>
+        </section>
+    </div>
+</section>
+{{- end }}

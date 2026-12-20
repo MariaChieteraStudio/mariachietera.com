@@ -1,5 +1,6 @@
 ---
 title: "About"
+layout: "about"
 subtitle: "Coach, Trainer, and Mindfulness Teacher based in London."
 description: "About Maria Chietera: ICF PCC coach, mindfulness meditation teacher (MMTCP), yoga teacher (RYT 280h), and sound healing practitioner in London."
 image: "images/about.jpg"
