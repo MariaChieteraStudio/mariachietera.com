@@ -35,6 +35,18 @@
   full_quote: |
     We have incorporated Maria's corporate yoga classes into our office space for more than a year now, and it has been a great addition. The classes help our team connect outside of work projects, fostering a stronger sense of community. Sessions are accessible to all levels, Maria creates a welcoming and inclusive atmosphere, and we plan to continue offering them regularly.
 
+- name: "Lavinia Cutinov"
+  initials: "LC"
+  role: "Product Experience"
+  context: "1:1 Coaching"
+  service_url: "/services/#coaching"
+  date: "March 2025"
+  quote: "In just five sessions Maria helped me navigate the confusion and choose a path aligned with my core values."
+  full_quote: |
+    Maria is not just a coach; she is a true supporter. When I asked Maria to coach me, she took it to another level. She made me feel that it was a true honour for her to help me navigate the confusion I was feeling at that time.
+
+    She brings so much enthusiasm to partnering with you that you'll love the coaching sessions, even when you discover some hard s...t about yourself. In just five sessions she helped me navigate the confusion and choose the path aligned with my core values. And oh, she is also very funny and alive.
+
 - name: "Ivana Atasanova"
   initials: "IA"
   role: "Account Manager, Berlin"
