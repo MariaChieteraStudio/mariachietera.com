@@ -1,0 +1,17 @@
+{{- define "main" }}
+<article class="page-article">
+    <div class="container container-narrow">
+        <header class="page-header contact-header">
+            <img class="contact-avatar" src="{{ "images/contact.jpg" | relURL }}" alt="Maria Chietera" width="84" height="84" />
+            <div>
+                <p class="eyebrow" style="margin-bottom:6px">Get in Touch</p>
+                <h1 style="margin-bottom:0">{{ .Title }}</h1>
+            </div>
+        </header>
+
+        <div class="prose">
+            {{ .Content }}
+        </div>
+    </div>
+</article>
+{{- end }}

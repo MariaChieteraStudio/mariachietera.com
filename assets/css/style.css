@@ -467,6 +467,16 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
     object-position: center 25%;
 }
 
+.pillar-img img.img-pos-right,
+.service-media img.img-pos-right {
+    object-position: 82% 20%;
+}
+
+.pillar-img img.img-pos-low,
+.service-media img.img-pos-low {
+    object-position: center 62%;
+}
+
 .pillar-body {
     padding: 22px 24px 26px;
 }
@@ -1157,6 +1167,22 @@ p { margin: 0 0 1.15em; text-wrap: pretty; }
 }
 
 /* Contact form */
+.contact-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 22%;
+    flex-shrink: 0;
+    border: 2px solid var(--border);
+}
+
 .contact-form {
     display: flex;
     flex-direction: column;
