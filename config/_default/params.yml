@@ -9,14 +9,16 @@ schema:
 profileMode:
   enabled: true
   title: "Maria Chietera"
-  subtitle: "Training | Coaching | Mindfulness"
+  subtitle: "Training · Coaching · Mindfulness"
   imageUrl: "https://avatars.githubusercontent.com/u/2708146?v=4"
   imageTitle: "Profile Picture"
-  imageWidth: 120
-  imageHeight: 120
+  imageWidth: 128
+  imageHeight: 128
   buttons:
-    - name: Coming Soon..
-      url: "/"
+    - name: About
+      url: "/about/"
+    - name: Get in Touch
+      url: "/contact/"
 
 socialIcons:
   - name: "instagram"

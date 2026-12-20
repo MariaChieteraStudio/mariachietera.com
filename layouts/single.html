@@ -1,0 +1,25 @@
+{{- define "main" }}
+<article class="page-article">
+    <div class="container container-narrow">
+        <header class="page-header">
+            {{- if eq .Section "posts" }}
+            <p class="eyebrow">{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} min read</p>
+            {{- end }}
+            <h1>{{ .Title }}</h1>
+            {{- with .Params.subtitle }}
+            <p class="page-subtitle">{{ . }}</p>
+            {{- end }}
+        </header>
+
+        {{- with .Params.image }}
+        <figure class="page-cover">
+            <img src="{{ . | relURL }}" alt="{{ $.Title }}" />
+        </figure>
+        {{- end }}
+
+        <div class="prose">
+            {{ .Content }}
+        </div>
+    </div>
+</article>
+{{- end }}

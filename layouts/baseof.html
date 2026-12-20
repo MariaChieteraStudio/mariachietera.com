@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ if .IsHome }}{{ site.Title }} — Training, Coaching & Mindfulness{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
+    {{- $desc := .Description | default .Summary | default site.Params.description | plainify | truncate 160 -}}
+    <meta name="description" content="{{ $desc }}" />
+    <meta name="author" content="{{ site.Params.author }}" />
+    <link rel="canonical" href="{{ .Permalink }}" />
+
+    <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}" />
+    <meta property="og:description" content="{{ $desc }}" />
+    <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
+    <meta property="og:url" content="{{ .Permalink }}" />
+    <meta property="og:image" content="{{ "images/hero.jpg" | absURL }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}" />
+    <meta name="twitter:description" content="{{ $desc }}" />
+    <meta name="twitter:image" content="{{ "images/hero.jpg" | absURL }}" />
+
+    {{- with .OutputFormats.Get "RSS" }}
+    <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}" />
+    {{- end }}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    {{- $css := resources.Get "css/style.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
+
+    {{- if .IsHome }}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "{{ site.Title }}",
+      "url": "{{ site.BaseURL }}",
+      "description": "{{ site.Params.description }}",
+      "image": "{{ "images/hero.jpg" | absURL }}",
+      "sameAs": [
+        "https://instagram.com/maria.chietera.coach/",
+        "https://www.linkedin.com/in/mariachietera/"
+      ]
+    }
+    </script>
+    {{- end }}
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+            <nav class="site-nav" aria-label="Primary">
+                {{- range site.Menus.main }}
+                <a href="{{ .URL | relURL }}"{{ if $.IsMenuCurrent "main" . }} class="active" aria-current="page"{{ end }}>{{ .Name }}</a>
+                {{- end }}
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {{- block "main" . }}{{- end }}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">&copy; {{ now.Year }} {{ site.Title }} · London</p>
+            <div class="footer-links">
+                <a href="mailto:hello@mariachietera.com">Email</a>
+                <a href="https://instagram.com/maria.chietera.coach/" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.linkedin.com/in/mariachietera/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="{{ "index.xml" | relURL }}">RSS</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

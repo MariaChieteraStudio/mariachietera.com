@@ -1,12 +1,36 @@
 baseURL = "https://mariachietera.com/"
 locale = "en-us"
 title = "Maria Chietera"
-theme = "paper-mod"
 enableRobotsTXT = true
 enableGitInfo = true
 
 [pagination]
   pagerSize = 10
+
+[menu]
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "services"
+    name = "Services"
+    url = "/services/"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "posts"
+    name = "Blog"
+    url = "/posts/"
+    weight = 3
+
+  [[menu.main]]
+    identifier = "contact"
+    name = "Contact"
+    url = "/contact/"
+    weight = 4
 
 # [services]
 #   [services.googleAnalytics]
