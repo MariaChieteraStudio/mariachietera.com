@@ -74,6 +74,10 @@
     {{- end }}
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    {{- if and .IsPage (eq .Section "blog") }}
+    <div id="reading-progress" aria-hidden="true"></div>
+    {{- end }}
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="{{ "/" | relURL }}">
@@ -87,10 +91,27 @@
                 <a href="{{ $menuUrl }}" class="{{ if eq .Identifier "contact" }}nav-cta{{ end }}{{ if $active }} active{{ end }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
                 {{- end }}
             </nav>
+            <div class="header-mobile-actions">
+                <a class="mobile-cta" href="{{ "/contact/" | relURL }}">Contact</a>
+                <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+                    <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
         </div>
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+            <div class="container mobile-nav-inner">
+                {{- range site.Menus.main }}
+                {{- $menuUrl := .URL | relURL }}
+                {{- $active := or (eq $.RelPermalink $menuUrl) (and (ne $menuUrl "/") (strings.HasPrefix $.RelPermalink $menuUrl)) }}
+                <a href="{{ $menuUrl }}" class="{{ if $active }}active{{ end }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+                {{- end }}
+                <a href="{{ "/testimonials/" | relURL }}" class="{{ if strings.HasPrefix .RelPermalink ("/testimonials/" | relURL) }}active{{ end }}">Testimonials</a>
+            </div>
+        </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         {{- block "main" . }}{{- end }}
     </main>
 
@@ -121,5 +142,42 @@
             </div>
         </div>
     </footer>
+
+    <script>
+    (function () {
+        var btn = document.querySelector(".menu-toggle");
+        var nav = document.getElementById("mobile-nav");
+        if (btn && nav) {
+            function setOpen(open) {
+                btn.setAttribute("aria-expanded", String(open));
+                nav.hidden = !open;
+                document.body.classList.toggle("menu-open", open);
+            }
+            btn.addEventListener("click", function () {
+                setOpen(nav.hidden);
+            });
+            document.addEventListener("keydown", function (e) {
+                if (e.key === "Escape" && !nav.hidden) setOpen(false);
+            });
+            document.addEventListener("click", function (e) {
+                if (!nav.hidden && !e.target.closest(".site-header")) setOpen(false);
+            });
+            nav.querySelectorAll("a").forEach(function (a) {
+                a.addEventListener("click", function () { setOpen(false); });
+            });
+        }
+
+        var bar = document.getElementById("reading-progress");
+        if (bar) {
+            var update = function () {
+                var h = document.documentElement;
+                var max = h.scrollHeight - h.clientHeight;
+                bar.style.width = max > 0 ? Math.min(100, (window.scrollY / max) * 100) + "%" : "0%";
+            };
+            window.addEventListener("scroll", update, { passive: true });
+            update();
+        }
+    })();
+    </script>
 </body>
 </html>
