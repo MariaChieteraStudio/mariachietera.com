@@ -14,6 +14,7 @@ Website for Maria Chietera (Training, Coaching, Mindfulness) built with [Hugo](h
 | --- | --- |
 | Blog articles | [`content/blog/`](content/blog/) |
 | Testimonials (Home & `/testimonials`) | [`data/testimonials.yaml`](data/testimonials.yaml) |
+| Events (Upcoming & Past) | [`data/events.yaml`](data/events.yaml) and [`layouts/events.html`](layouts/events.html) |
 | Home page (Hero, partner logos, pillars) | [`layouts/home.html`](layouts/home.html) |
 | Services page | [`layouts/services.html`](layouts/services.html) |
 | About page (bio, experience, credentials, badges) | [`layouts/about.html`](layouts/about.html) |
@@ -49,6 +50,24 @@ Set `draft: true` to keep an article hidden until ready to publish.
 ### Adding a Testimonial
 
 Add a new entry to [`data/testimonials.yaml`](data/testimonials.yaml). Set `featured: true` to show it in the 3-card row on the Home page (all entries appear on `/testimonials/`).
+
+### Adding an Event
+
+Add a new entry under `upcoming:` or `past:` in [`data/events.yaml`](data/events.yaml):
+
+```yaml
+upcoming:
+  - title: "Mindfulness Workshop in London"
+    date: "May 2026"
+    format: "London" # or "Online"
+    venue: "Yonder" # optional
+    venue_url: "https://www.thisisyonder.com/" # optional
+    category: "Workshop"
+    url: "https://..." # optional booking link (shown on upcoming events)
+    description: "Short summary of the event."
+```
+
+When an event finishes, move it from `upcoming:` to `past:` (newest first). Leaving `upcoming: []` automatically shows the newsletter & inquiry card.
 
 ## Local Development
 
