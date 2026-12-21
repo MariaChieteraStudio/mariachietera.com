@@ -1,0 +1,83 @@
+{{- define "main" }}
+<section class="page-article">
+    <div class="container">
+        <header class="page-header container-narrow" style="padding:0">
+            <p class="eyebrow">Gatherings &amp; Workshops</p>
+            <h1>{{ .Title }}</h1>
+            {{- with .Params.subtitle }}
+            <p class="page-subtitle">{{ . }}</p>
+            {{- end }}
+        </header>
+
+        <section class="events-section">
+            <div class="events-section-head">
+                <p class="eyebrow">Upcoming</p>
+                <h2>Next events</h2>
+            </div>
+
+            {{- with hugo.Data.events.upcoming }}
+            <div class="events-grid">
+                {{- range . }}
+                <article class="event-card event-card-upcoming">
+                    <div class="event-meta">
+                        <span class="event-tag">{{ .category }}</span>
+                        <span class="event-date">{{ .date }}</span>
+                    </div>
+                    <h3>{{ .title }}</h3>
+                    <p class="event-loc">{{ .format }}{{ with .location }} · {{ . }}{{ end }}{{ with .venue }} · {{ . }}{{ end }}</p>
+                    <p class="event-desc">{{ .description }}</p>
+                    {{- with .url }}
+                    <a class="btn btn-primary" href="{{ . }}" target="_blank" rel="noopener">Reserve a spot &#8599;</a>
+                    {{- end }}
+                </article>
+                {{- end }}
+            </div>
+            {{- else }}
+            <div class="events-upcoming-empty">
+                <div class="events-upcoming-copy">
+                    <h3>New dates coming soon</h3>
+                    <p>Public workshops, retreats, and mindfulness circles are announced first in my newsletter. Looking for a private workshop, retreat, or team event in London or online?</p>
+                </div>
+                <div class="btn-row">
+                    <a class="btn btn-primary" href="https://mariachietera.kit.com/" target="_blank" rel="noopener">Join the Newsletter &#8599;</a>
+                    <a class="btn btn-secondary" href="{{ "/contact/?topic=Corporate+%2F+Studio+Session" | relURL }}">Inquire About an Event</a>
+                </div>
+            </div>
+            {{- end }}
+        </section>
+
+        <section class="events-section">
+            <div class="events-section-head">
+                <p class="eyebrow">Archive</p>
+                <h2>Past events &amp; programmes</h2>
+            </div>
+
+            <div class="events-grid">
+                {{- range hugo.Data.events.past }}
+                <article class="event-card">
+                    <div class="event-meta">
+                        <span class="event-tag">{{ .category }}</span>
+                        <span class="event-date">{{ .date }}</span>
+                    </div>
+                    <h3>{{ .title }}</h3>
+                    <p class="event-loc">
+                        <span>{{ .format }}</span>
+                        {{- with .location }}<span>{{ . }}</span>{{ end -}}
+                        {{- if .venue -}}
+                        <span>{{- if .venue_url }}<a href="{{ .venue_url }}" target="_blank" rel="noopener">{{ .venue }} &#8599;</a>{{ else }}{{ .venue }}{{ end -}}</span>
+                        {{- end -}}
+                    </p>
+                    <p class="event-desc">{{ .description }}</p>
+                </article>
+                {{- end }}
+            </div>
+        </section>
+
+        <section class="cta-box" style="margin-top: 64px;">
+            <h2>Planning a retreat or team event?</h2>
+            <p>I design and facilitate in-person retreats, workplace mindfulness workshops, and leadership sessions tailored to your group, in English or Italian.</p>
+            <a class="btn btn-primary" href="{{ "/contact/?topic=Corporate+%2F+Studio+Session" | relURL }}">Get in Touch</a>
+        </section>
+    </div>
+</section>
+{{- end }}

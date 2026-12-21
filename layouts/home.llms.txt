@@ -8,6 +8,7 @@ Maria Chietera is an ICF Professional Certified Coach (PCC), Senior Faculty coac
 
 - [Home]({{ site.BaseURL }}): Overview of coaching, training, and mindfulness & movement practice
 - [Services]({{ "services/" | absURL }}): 1:1 & team coaching, ICF & leadership training, mindfulness meditation, yoga, and sound healing
+- [Events]({{ "events/" | absURL }}): Upcoming and past workshops, retreats, ICF sessions, and community yoga & mindfulness gatherings
 - [About]({{ "about/" | absURL }}): Background, experience, and accredited credentials
 - [Testimonials]({{ "testimonials/" | absURL }}): Reflections from coaching clients, mindfulness students, and corporate partners
 - [Blog]({{ "blog/" | absURL }}): Articles on coaching, mindfulness, facilitation, and sustainable growth
