@@ -1,10 +1,17 @@
 {{- define "main" }}
-<section class="page-article">
-    <div class="container container-narrow empty-state">
-        <p class="eyebrow">404</p>
-        <h1>Page not found</h1>
-        <p>The page you are looking for does not exist or has moved.</p>
-        <a class="btn btn-primary" href="{{ "/" | relURL }}">Back to Home</a>
+<section class="page-article not-found-section">
+    <div class="container container-narrow">
+        <div class="not-found-card">
+            <img class="not-found-mark" src="{{ "images/logo-mark.svg" | relURL }}" alt="" width="44" height="44" aria-hidden="true" />
+            <p class="not-found-code" aria-hidden="true">404</p>
+            <h1>Page not found</h1>
+            <p class="not-found-copy">The page you are looking for does not exist or may have moved. Here are a few places to continue.</p>
+            <div class="btn-row not-found-actions">
+                <a class="btn btn-primary" href="{{ "/" | relURL }}">Back to Home</a>
+                <a class="btn btn-secondary" href="{{ "/services/" | relURL }}">Explore Services</a>
+                <a class="btn btn-secondary" href="{{ "/contact/" | relURL }}">Contact</a>
+            </div>
+        </div>
     </div>
 </section>
 {{- end }}
