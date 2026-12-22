@@ -68,6 +68,9 @@
                         {{- end -}}
                     </p>
                     <p class="event-desc">{{ .description }}</p>
+                    {{- with .url }}
+                    <p style="margin: 12px 0 0;"><a class="text-link" href="{{ . }}" target="_blank" rel="noopener">Event page &#8599;</a></p>
+                    {{- end }}
                 </article>
                 {{- end }}
             </div>
