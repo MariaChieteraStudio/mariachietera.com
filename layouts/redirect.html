@@ -1,0 +1,33 @@
+{{- $target := .Params.redirectUrl -}}
+{{- if and (not $target) .Params.redirectParam -}}
+    {{- $target = index site.Params (.Params.redirectParam | lower) -}}
+{{- end -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ .Title }} | {{ site.Title }}</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="{{ $target }}" />
+    <meta http-equiv="refresh" content="0; url={{ $target }}" />
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #f9f6f1;
+            color: #262320;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            text-align: center;
+            padding: 24px;
+        }
+        a { color: #234d37; }
+    </style>
+    <script>window.location.replace({{ $target | jsonify | safeJS }});</script>
+</head>
+<body>
+    <p>Redirecting to <a href="{{ $target }}">{{ $target }}</a>&hellip;</p>
+</body>
+</html>

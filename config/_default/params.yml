@@ -2,6 +2,7 @@ defaultTheme: light
 disableThemeToggle: true
 author: "Maria Chietera"
 description: "ICF PCC Coach, Trainer, and Mindfulness & Yoga Teacher in London and online. 1:1 and team coaching, ICF training, mindfulness meditation, and sound healing."
+newsletterUrl: "https://mariachietera.kit.com/"
 
 schema:
   publisherType: "Person"
