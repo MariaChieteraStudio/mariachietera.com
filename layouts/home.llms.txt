@@ -27,7 +27,7 @@ Maria Chietera is an ICF Professional Certified Coach (PCC), Senior Faculty coac
 
 ## Links
 
-- Book an intro call: https://calendar.app.google/BFUdmmTiKWS8cJ9v8
+- Book an intro call: {{ site.Params.bookingUrl }}
 - Newsletter: {{ site.Params.newsletterUrl }}
 - LinkedIn: https://www.linkedin.com/in/mariachietera/
 - Instagram: https://instagram.com/maria.chietera.coach/

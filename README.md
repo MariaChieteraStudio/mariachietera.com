@@ -20,7 +20,7 @@ Website for Maria Chietera (Training, Coaching, Mindfulness) built with [Hugo](h
 | About page (bio, experience, credentials, badges) | [`layouts/about.html`](layouts/about.html) |
 | Contact page & email form | [`content/contact.md`](content/contact.md), [`layouts/contact.html`](layouts/contact.html), and [`layouts/_shortcodes/contact-form.html`](layouts/_shortcodes/contact-form.html) |
 | Brand Guidelines page | [`layouts/brand.html`](layouts/brand.html) |
-| Newsletter link & `/newsletter` redirect | [`config/_default/params.yml`](config/_default/params.yml) (`newsletterUrl`) |
+| Newsletter & booking links (`/newsletter`, `/call`) | [`config/_default/params.yml`](config/_default/params.yml) (`newsletterUrl`, `bookingUrl`, `bookingEmbedUrl`) |
 | Site navigation & title | [`config/_default/hugo.toml`](config/_default/hugo.toml) |
 | Photos, logos & badges | [`static/images/`](static/images/) |
 | Downloadable brand kit assets | [`static/brand/`](static/brand/) |
@@ -70,15 +70,18 @@ upcoming:
 
 When an event finishes, move it from `upcoming:` to `past:` (newest first). Leaving `upcoming: []` automatically shows the newsletter & inquiry card.
 
-### Changing the Newsletter Link
+### Changing the Newsletter & Booking Links
 
-[`mariachietera.com/newsletter`](https://mariachietera.com/newsletter) redirects visitors to the newsletter URL configured in [`config/_default/params.yml`](config/_default/params.yml):
+Short redirect links on the site are configured in [`config/_default/params.yml`](config/_default/params.yml):
 
 ```yaml
 newsletterUrl: "https://mariachietera.kit.com/"
+bookingUrl: "https://calendar.app.google/BFUdmmTiKWS8cJ9v8"
+bookingEmbedUrl: "https://calendar.google.com/calendar/appointments/schedules/..."
 ```
 
-Updating `newsletterUrl` in that single file automatically updates the `/newsletter` redirect as well as the footer link and newsletter buttons on the Blog and Events pages.
+- **Newsletter ([`mariachietera.com/newsletter`](https://mariachietera.com/newsletter))**: Updating `newsletterUrl` updates the `/newsletter` redirect as well as the footer link and newsletter buttons on the Blog and Events pages.
+- **Book a free intro call ([`mariachietera.com/call`](https://mariachietera.com/call))**: Updating `bookingUrl` updates the `/call` redirect and the "Open in new tab" link in the Contact page booking modal. Update `bookingEmbedUrl` as well if you change the embedded Google Calendar appointment schedule on `/contact/`.
 
 ## Local Development
 

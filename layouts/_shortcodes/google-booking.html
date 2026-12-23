@@ -1,5 +1,5 @@
-{{- $embedUrl := .Get "embed" -}}
-{{- $directUrl := .Get "url" | default $embedUrl -}}
+{{- $embedUrl := .Get "embed" | default site.Params.bookingEmbedUrl -}}
+{{- $directUrl := .Get "url" | default site.Params.bookingUrl | default $embedUrl -}}
 <div class="booking-card booking-card-compact">
     <div class="booking-card-copy">
         <p class="eyebrow" style="margin-bottom:6px">Online &middot; Free</p>
