@@ -3,6 +3,8 @@ title: "Why mindfulness actually matters at work"
 date: 2022-09-08T08:45:00Z
 draft: false
 tags: ["mindfulness", "workplace"]
+aliases:
+  - /2024/10/21/in-love-with-mindfulness-to-work/
 ---
 
 Mindfulness has a bit of a reputation problem in the corporate world. People sometimes picture a mandatory breathing app, forced positivity, or someone telling you to meditate while your inbox is on fire.
